@@ -1,0 +1,42 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+:root{
+  --primary: #004aad;
+  --main-height: 64px;
+  --second-height: 64px;
+}
+body { font-family: 'Poppins', sans-serif; background:#f8faff; color:#333; }
+
+/* position second nav below main and keep both fixed */
+.second-nav { top: var(--main-height); height: var(--second-height); z-index:1030; border-top: none; }
+/* spacer equals combined height */
+#navSpacer { height: calc(var(--main-height) + var(--second-height)); }
+
+/* thin blue divider between navbars */
+#mainNav { border-bottom: 1px solid rgba(0,0,0,0.08); }
+.second-nav { box-shadow: none; border-bottom: 3px solid var(--primary); }
+
+/* carousel */
+.carousel-item img { height: 50vh; object-fit: cover; width:100%; }
+.carousel-caption { background: rgba(0,0,0,0.32); padding:8px 12px; border-radius:6px; }
+
+/* second nav buttons */
+#secondNavInner { gap: 10px; }
+#secondNavInner .btn { min-width: 120px; border-radius: 8px; font-weight:600; color:var(--primary); background: transparent; border: 1px solid rgba(0,74,173,0.12); }
+#secondNavInner .btn:hover { background: rgba(0,74,173,0.06); transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,74,173,0.06); }
+#secondNavInner .btn.active { background: var(--primary); color: white; border-color: var(--primary); }
+
+/* custom always-visible next button over carousel */
+.carousel-next-btn { position: absolute; right: 20px; top: 50%; transform: translateY(-50%); z-index:1050; width:52px; height:52px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:22px; box-shadow:0 8px 20px rgba(0,0,0,0.18); border:none; }
+.carousel-next-btn:focus { outline: none; box-shadow:0 0 0 4px rgba(0,74,173,0.12); }
+
+/* content animations */
+.animate { opacity:0; transform: translateY(18px); transition: all 600ms ease; }
+.animate.visible { opacity:1; transform: translateY(0); }
+
+/* responsive tweaks */
+@media (max-width: 575px) {
+  .carousel-item img { height: 35vh; }
+  #secondNavInner .btn { min-width: 90px; padding:6px 10px; font-size:14px; }
+  .carousel-next-btn { right: 10px; width:44px; height:44px; font-size:18px; }
+}

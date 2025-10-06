@@ -1,0 +1,158 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Committee - Home</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Main fixed navbar -->
+    <nav id="mainNav" class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm fixed-top">
+      <div class="container">
+        <a class="navbar-brand text-primary fw-bold" href="index.html">Our Committee</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavCollapse">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="images.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="videos.html">Videos</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Second fixed navbar (white background, blue buttons) -->
+    <nav id="secondNav" class="navbar navbar-light bg-white border-bottom fixed-top second-nav">
+      <div class="container justify-content-center">
+        <div id="secondNavInner" class="w-100 d-flex gap-2 overflow-auto py-2 align-items-center">
+          <a class="btn btn-outline-primary flex-shrink-0" href="#about">About Us</a>
+          <a class="btn btn-outline-primary flex-shrink-0" href="#images">Images</a>
+          <a class="btn btn-outline-primary flex-shrink-0" href="#contributions">Contributions</a>
+          <a class="btn btn-outline-primary flex-shrink-0" href="#contact">Contact Us</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- spacer equal to combined nav height -->
+    <div id="navSpacer"></div>
+
+    <!-- Carousel (hero) -->
+    <header class="container-fluid px-0 position-relative">
+      <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4500">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="assets/images/slide1.webp" class="d-block w-100" alt="Slide 1">
+            <div class="carousel-caption d-none d-md-block text-start">
+              <h3 class="hero-title">Committee Annual Meet</h3>
+              <p class="hero-sub">Working together for a better community</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="assets/images/slide2.jpeg" class="d-block w-100" alt="Slide 2">
+            <div class="carousel-caption d-none d-md-block text-start">
+              <h3 class="hero-title">Community Outreach</h3>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="assets/images/slide3.jpg" class="d-block w-100" alt="Slide 3">
+            <div class="carousel-caption d-none d-md-block text-start">
+              <h3 class="hero-title">Annual Awards</h3>
+            </div>
+          </div>
+        </div>
+        <!-- Bootstrap controls kept, plus custom visible right-arrow button -->
+        <button class="carousel-control-prev d-none d-md-flex" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Previous">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next d-none d-md-flex" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+
+        <!-- Always-visible custom right arrow button (mobile+desktop) -->
+        <button id="customNext" class="btn btn-primary carousel-next-btn" aria-label="Next slide">
+          &#9654;
+        </button>
+      </div>
+    </header>
+
+    <main class="container my-5">
+      <!-- About section: expanded content, no image -->
+      <section id="about" class="py-5 animate">
+        <div class="row">
+          <div class="col-12">
+            <h2 class="text-primary">About Our Committee</h2>
+            <p class="lead">Our committee is a dedicated group of professionals and volunteers committed to serving the community with integrity, transparency, and passion. We plan and execute programs that uplift citizens, provide education, and improve public health and environmental sustainability.</p>
+            <p>Founded with the vision to create meaningful change, our committee organises workshops, outreach drives, scholarship programs, and health camps. We collaborate with local organisations, schools, and volunteers to maximize impact and ensure sustained benefits to the community.</p>
+            <p>Key focus areas include education and skill-building, health and wellness initiatives, environmental protection projects, and community welfare programs. We are proud of our track record: increased school attendance in program areas, successful health camps reaching hundreds of residents, and green drives that planted thousands of trees.</p>
+            <p>We continuously measure outcomes and adapt our approaches to make sure resources are used effectively. Our members include experts from diverse fields who offer mentorship and leadership, ensuring each program is well-managed and transparent.</p>
+            <p>Joining hands with local partners and supporters, we welcome volunteers and donors who share our vision. Together, we aim to build a healthier, better-educated, and more sustainable community for future generations.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Images section -->
+      <section id="images" class="py-5 animate">
+        <h2 class="text-primary text-center mb-4">Images</h2>
+        <div class="row g-3">
+          <div class="col-6 col-md-4 col-lg-3"><img src="assets/images/event1.jpg" class="img-fluid rounded" alt=""></div>
+          <div class="col-6 col-md-4 col-lg-3"><img src="assets/images/event2.jpg" class="img-fluid rounded" alt=""></div>
+          <div class="col-6 col-md-4 col-lg-3"><img src="assets/images/event3.jpg" class="img-fluid rounded" alt=""></div>
+          <div class="col-6 col-md-4 col-lg-3"><img src="assets/images/event4.jpg" class="img-fluid rounded" alt=""></div>
+        </div>
+      </section>
+
+      <!-- Contributions section -->
+      <section id="contributions" class="py-5 animate">
+        <h2 class="text-primary text-center mb-4">Contributions</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Scholarship Drive</h5>
+                <p class="card-text">Support for deserving students.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Health Camp</h5>
+                <p class="card-text">Free health checkups.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Environmental Drive</h5>
+                <p class="card-text">Tree plantation and cleanliness.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+      <section id="contact" class="py-5 animate">
+        <h2 class="text-primary text-center mb-3">Contact Us</h2>
+        <p class="text-center">committee@example.com | +91 9876543210</p>
+      </section>
+    </main>
+
+    <footer class="bg-primary text-white py-4">
+      <div class="container text-center">
+        <small>© 2025 Committee. All rights reserved.</small>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
